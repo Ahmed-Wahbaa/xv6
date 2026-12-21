@@ -26,7 +26,7 @@ struct inode {
   short minor;
   short nlink;
   uint size;
-  uint addrs[NDIRECT+1];
+  uint addrs[NDIRECT+2]; //changed the size 10 Direct 1 indirect 1 double indiret
 };
 
 // map major device number to device functions.
