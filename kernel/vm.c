@@ -152,9 +152,10 @@ vmprintwalk(pagetable_t pagetable, int level,uint64 va)
     if(pte&PTE_V){
       uint64 address =va| ((uint64)i << PXSHIFT(level));
       //Print dots according to the current level
-      for(int j=0 ;j<3-level ;j++){
+      printf(" ");
+      for(int j=0;j<3-level;j++){
         printf("..");
-        if(j < 2-level)
+        if(j<2-level)
           printf(" ");
       }
       //Print virtual address,PTE and physical address
